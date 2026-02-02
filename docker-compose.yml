@@ -1,0 +1,12 @@
+version: '3'
+services:
+  trader:
+    image: python:3.9-slim
+    volumes:
+      - .:/app
+    working_dir: /app
+    tty: true
+    environment:
+      - TERM=xterm-256color
+      - FORCE_COLOR=true
+    command: sh -c "pip install yfinance pandas numpy rich > /dev/null 2>&1 && python3 -u src/main.py"
