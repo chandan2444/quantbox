@@ -17,3 +17,5 @@ Automated trading bot for forex markets and prop firm challenges.
 
 ## DevOps Journey
 Learning full DevOps stack through this project.
+
+#this is to check and understand how commits work.
